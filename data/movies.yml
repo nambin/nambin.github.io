@@ -251,6 +251,21 @@
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/iPOn6DinuVyLY17YM9mKuPofV08.jpg
   date_committed: 2026-08-02
+- title: Obsession
+  year: 2026
+  director: Curry Barker
+  is_korean_director: false
+  imdb_id: tt37287335
+  imdb_url: https://www.imdb.com/title/tt37287335
+  tmdb_url: https://www.themoviedb.org/movie/1339713
+  tmdb_title: null
+  tmdb_original_title: Obsession
+  tmdb_original_language: English
+  tmdb_director_name_1: Curry Barker
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg
+  date_committed: 2026-10-17
 - title: Pressure
   year: 2026
   director: Anthony Maras
@@ -458,6 +473,21 @@
     - Cannes Palme d'Or
   awards:
     - cannes
+- title: The Ugly (얼굴)
+  year: 2025
+  director: 연상호
+  is_korean_director: true
+  imdb_id: tt33514451
+  imdb_url: https://www.imdb.com/title/tt33514451
+  tmdb_url: https://www.themoviedb.org/movie/1316719
+  tmdb_title: The Ugly
+  tmdb_original_title: 얼굴
+  tmdb_original_language: Korean
+  tmdb_director_name_1: Yeon Sang-ho
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/sNLTSYHRfQJ2gpdrA2UXjkfEije.jpg
+  date_committed: 2026-10-11
 - title: People and Meat (사람과 고기)
   year: 2025
   director: 양종현
@@ -700,6 +730,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/z53D72EAOxGRqdr7KXXWp9dJiDe.jpg
+- title: Romería
+  year: 2025
+  director: Carla Simón
+  is_korean_director: false
+  imdb_id: tt32538648
+  imdb_url: https://www.imdb.com/title/tt32538648
+  tmdb_url: https://www.themoviedb.org/movie/1182861
+  tmdb_title: null
+  tmdb_original_title: Romería
+  tmdb_original_language: Spanish
+  tmdb_director_name_1: Carla Simón
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/rkCHBDGgc6UW9ETyTWZ0RiEiten.jpg
+  date_committed: 2026-10-25
 - title: Afternoons of Solitude (Tardes de soledad)
   year: 2025
   director: Albert Serra
@@ -898,6 +943,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/ruImrzB4POsrgwCMozmOBV67zs5.jpg
+- title: Parthenope
+  year: 2024
+  director: Paolo Sorrentino
+  is_korean_director: false
+  imdb_id: tt23853982
+  imdb_url: https://www.imdb.com/title/tt23853982
+  tmdb_url: https://www.themoviedb.org/movie/1109255
+  tmdb_title: null
+  tmdb_original_title: Parthenope
+  tmdb_original_language: Italian
+  tmdb_director_name_1: Paolo Sorrentino
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/k3BL39ca5pliALDTzUdC9ZIB9gk.jpg
+  date_committed: 2026-11-06
 - title: The Seed of the Sacred Fig (Les Graines du figuier sauvage)
   year: 2024
   director: Mohammad Rasoulof
@@ -2818,6 +2878,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/wwrvjmcgkDyB2RbCbIVLXZf82pl.jpg
+- title: Emma.
+  year: 2020
+  director: Autumn de Wilde
+  is_korean_director: false
+  imdb_id: tt9214832
+  imdb_url: https://www.imdb.com/title/tt9214832
+  tmdb_url: https://www.themoviedb.org/movie/556678
+  tmdb_title: null
+  tmdb_original_title: Emma.
+  tmdb_original_language: English
+  tmdb_director_name_1: Autumn de Wilde
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/uHpHzbHLSsVmAuuGuQSpyVDZmDc.jpg
+  date_committed: 2026-10-29
 - title: Marona's Fantastic Tale
   year: 2020
   director: Anca Damian
@@ -4946,6 +5021,21 @@
   tmdb_num_directors: 2
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/1NX6NTj9FiiJwEgRUmEifSzE7Na.jpg
   custom_korean_title: 바르다가 사랑한 얼굴들
+- title: Spoor (Pokot)
+  year: 2017
+  director: Agnieszka Holland
+  is_korean_director: false
+  imdb_id: tt5328350
+  imdb_url: https://www.imdb.com/title/tt5328350
+  tmdb_url: https://www.themoviedb.org/movie/432799
+  tmdb_title: Spoor
+  tmdb_original_title: Pokot
+  tmdb_original_language: Polish
+  tmdb_director_name_1: Agnieszka Holland
+  tmdb_director_name_2: Kasia Adamik
+  tmdb_num_directors: 2
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/8a3rRg9hMp1swcejSGbUSDdSFl1.jpg
+  date_committed: 2026-10-22
 - title: Manchester by the sea
   year: 2016
   director: Kenneth Lonergan
@@ -5159,6 +5249,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/vNVFt6dtcqnI7hqa6LFBUibuFiw.jpg
+- title: Seoul Station (서울역)
+  year: 2016
+  director: 연상호
+  is_korean_director: true
+  imdb_id: tt3845670
+  imdb_url: https://www.imdb.com/title/tt3845670
+  tmdb_url: https://www.themoviedb.org/movie/389868
+  tmdb_title: Seoul Station
+  tmdb_original_title: 서울역
+  tmdb_original_language: Korean
+  tmdb_director_name_1: Yeon Sang-ho
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/4O9pQggt8V7a9g6brsyZx2zEHRj.jpg
+  date_committed: 2026-10-30
 - title: 강철비
   year: 2016
   director: 양우석
@@ -5617,22 +5722,6 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/c7BXGhHwvK1AfDCmfPTtw5LsuIU.jpg
-- title: 베테랑 (Veteran)
-  year: 2015
-  director: 류승완
-  country: Korea
-  is_korean_director: true
-  imdb_id: tt4768764
-  imdb_url: https://www.imdb.com/title/tt4768764
-  tmdb_url: https://www.themoviedb.org/movie/346646
-  tmdb_title: Veteran
-  tmdb_original_title: 베테랑
-  tmdb_original_language: Korean
-  tmdb_director_name_1: Ryoo Seung-wan
-  tmdb_director_name_2: null
-  tmdb_num_directors: 1
-  tmdb_poster_url: https://image.tmdb.org/t/p/w200/59KtPlcr2GQIudEA6B5KNY5NnBf.jpg
-  masterpiece: true
 - title: 'Mad Max: Fury Road'
   year: 2015
   director: George Miller
@@ -5822,6 +5911,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/4jhKRDWdaVQXeJYQs9GaLbld7ex.jpg
+- title: 베테랑 (Veteran)
+  year: 2015
+  director: 류승완
+  country: Korea
+  is_korean_director: true
+  imdb_id: tt4768764
+  imdb_url: https://www.imdb.com/title/tt4768764
+  tmdb_url: https://www.themoviedb.org/movie/346646
+  tmdb_title: Veteran
+  tmdb_original_title: 베테랑
+  tmdb_original_language: Korean
+  tmdb_director_name_1: Ryoo Seung-wan
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/59KtPlcr2GQIudEA6B5KNY5NnBf.jpg
 - title: The Lobster
   year: 2015
   director: Yorgos Lanthimos
@@ -6656,6 +6760,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/hYBj2NWvYp0JoiOb4MMdD6MDCFz.jpg
+- title: The Fake (사이비)
+  year: 2013
+  director: 연상호
+  is_korean_director: true
+  imdb_id: tt3091272
+  imdb_url: https://www.imdb.com/title/tt3091272
+  tmdb_url: https://www.themoviedb.org/movie/211247
+  tmdb_title: The Fake
+  tmdb_original_title: 사이비
+  tmdb_original_language: Korean
+  tmdb_director_name_1: Yeon Sang-ho
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/gcSsEKxGinzyaGXkbo0iKVwHb4G.jpg
+  date_committed: 2026-10-17
 - title: 설국열차
   year: 2013
   director: 봉준호
@@ -7065,6 +7184,20 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/3ppxP6yFoKxkA3jQkDdv3E9u1tc.jpg
+- title: Helpless (화차)
+  year: 2012
+  director: 변영주
+  is_korean_director: true
+  imdb_id: tt2308725
+  imdb_url: https://www.imdb.com/title/tt2308725
+  tmdb_url: https://www.themoviedb.org/movie/108972
+  tmdb_title: Helpless
+  tmdb_original_title: 화차
+  tmdb_original_language: Korean
+  tmdb_director_name_1: Byun Young-joo
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/yt1ZQ0C8C8fayMK8VRXiWX40Its.jpg
 - title: 베를린
   year: 2012
   director: 류승완
@@ -7574,6 +7707,21 @@
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/6vpSXK8tAbwlfow5EpYqPnAI30i.jpg
   date_committed: 2026-06-26
+- title: The King of Pigs (돼지의 왕)
+  year: 2011
+  director: 연상호
+  is_korean_director: true
+  imdb_id: tt2086830
+  imdb_url: https://www.imdb.com/title/tt2086830
+  tmdb_url: https://www.themoviedb.org/movie/91088
+  tmdb_title: The King of Pigs
+  tmdb_original_title: 돼지의 왕
+  tmdb_original_language: Korean
+  tmdb_director_name_1: Yeon Sang-ho
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/o93tMT3eyeOXBZ8F8TiGQWUq3Ta.jpg
+  date_committed: 2026-10-15
 - title: 퍼펙트 게임
   year: 2011
   director: 박희곤
@@ -9185,6 +9333,21 @@
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/dFipUR6W0y3PPkuVS8gjFd929m2.jpg
   date_committed: 2026-05-10
+- title: Becoming Jane
+  year: 2007
+  director: Julian Jarrold
+  is_korean_director: false
+  imdb_id: tt0416508
+  imdb_url: https://www.imdb.com/title/tt0416508
+  tmdb_url: https://www.themoviedb.org/movie/2977
+  tmdb_title: null
+  tmdb_original_title: Becoming Jane
+  tmdb_original_language: English
+  tmdb_director_name_1: Julian Jarrold
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/yHA6JEn57MBGp2yGFgYyopJvk2O.jpg
+  date_committed: 2026-10-28
 - title: Once
   year: 2007
   director: John Carney
@@ -10321,6 +10484,20 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg
+- title: If Only
+  year: 2004
+  director: Gil Junger
+  is_korean_director: false
+  imdb_id: tt0332136
+  imdb_url: https://www.imdb.com/title/tt0332136
+  tmdb_url: https://www.themoviedb.org/movie/15775
+  tmdb_title: null
+  tmdb_original_title: If Only
+  tmdb_original_language: English
+  tmdb_director_name_1: Gil Junger
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/m55qCh44VzrDhWSINr1MdB7RtAb.jpg
 - title: Harry Potter and the Prisoner of Azkaban
   year: 2004
   director: Alfonso Cuarón
@@ -10829,6 +11006,20 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/xgF6Syq1iN4Qh3bXoTcQA57P3G8.jpg
+- title: Addicted (중독)
+  year: 2002
+  director: 박영훈
+  is_korean_director: true
+  imdb_id: tt0336678
+  imdb_url: https://www.imdb.com/title/tt0336678
+  tmdb_url: https://www.themoviedb.org/movie/67025
+  tmdb_title: Addicted
+  tmdb_original_title: 중독
+  tmdb_original_language: Korean
+  tmdb_director_name_1: Park Young-hoon
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/znBcfFX8BjFDCDwiW5MrKqXPKhT.jpg
 - title: 공공의 적
   year: 2002
   director: 강우석
@@ -11435,6 +11626,20 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/iOyWhkeDJ7GY2VcA93KF0oLzLV6.jpg
+- title: Between Calmness and Passion (冷静と情熱のあいだ)
+  year: 2001
+  director: Isamu Nakae
+  is_korean_director: false
+  imdb_id: tt0291753
+  imdb_url: https://www.imdb.com/title/tt0291753
+  tmdb_url: https://www.themoviedb.org/movie/33346
+  tmdb_title: Between Calmness and Passion
+  tmdb_original_title: 冷静と情熱のあいだ
+  tmdb_original_language: Japanese
+  tmdb_director_name_1: Isamu Nakae
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/7BFQHyDcC58MReFpCpbgK9oDAzO.jpg
 - title: Mulholland Drive
   year: 2001
   director: David Lynch
