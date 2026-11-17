@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>자리 배치</title>
+    <link rel="icon" href="data:," />
+    <style>:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;--bg:#f6f5f2;--card:#fff;--text:#1d1d1f;--muted:#66666b;--line:#e2e0da;--desk-line:#c4c1b9;--input-line:#bdbab3;--a-bg:#edf2fa;--b-bg:#faf1e7;--front-bg:#ebe8e1;--accent:#2f5bd3;--error:#c0352b}[hidden]{display:none!important}*{box-sizing:border-box}body{color:var(--text);background:var(--bg);margin:0;padding:1rem;font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,sans-serif}h1{margin:0 0 .75rem;font-size:1.25rem}.form{flex-wrap:wrap;align-items:flex-start;gap:.75rem 1.5rem;margin-bottom:.75rem;display:flex}.fields{flex-wrap:wrap;gap:.75rem 1.5rem;display:flex}.field{grid-template-columns:auto 4.5rem;align-items:center;column-gap:.5rem;display:grid}.field .error{grid-column:1/-1}.error{max-width:16rem;color:var(--error);margin:.25rem 0 0;font-size:.8125rem}.error:empty{display:none}.field-pair>.error{width:0;min-width:100%;max-width:none}input{width:100%;height:2.25rem;font:inherit;color:inherit;background:var(--card);border:1px solid var(--input-line);border-radius:6px;padding:0 .5rem}input[aria-invalid=true]{border-color:var(--error)}button{height:2.25rem;font:inherit;color:#fff;background:var(--accent);cursor:pointer;border:0;border-radius:6px;padding:0 1.25rem;font-weight:600}button:disabled{opacity:.5;cursor:progress}input:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.status-line{flex-wrap:wrap;align-items:center;gap:.5rem .75rem;margin-bottom:1rem;display:flex}progress{width:min(20rem,100%);height:.5rem;accent-color:var(--accent)}.status{color:var(--muted);margin:0}.status:empty{display:none}.visually-hidden{clip:rect(0 0 0 0);white-space:nowrap;width:1px;height:1px;position:absolute;overflow:hidden}.results{--cols:3;transition:opacity .15s}.results.stale{opacity:.4}.summary{grid-template-columns:auto 1fr;gap:.25rem 1rem;margin:0 0 1rem;display:grid}.summary dt{color:var(--muted)}.summary dd{font-variant-numeric:tabular-nums;margin:0}.weeks{--card-min:calc(var(--cols) * 4.9rem + 1.75rem);grid-template-columns:repeat(auto-fill, minmax(min(100%, var(--card-min)), 1fr));gap:1rem;display:grid}.week{background:var(--card);border:1px solid var(--line);break-inside:avoid;border-radius:8px;min-width:0;padding:.75rem}.week-title{margin:0 0 .5rem;font-size:.95rem;font-weight:600}.scroller{overflow-x:auto}.front{letter-spacing:.3em;text-align:center;color:var(--muted);background:var(--front-bg);border-radius:3px;margin-bottom:.4rem;padding:.15rem;font-size:.7rem}.room{width:max-content;min-width:100%;font-size:clamp(.6875rem, calc((100vw - 4rem) / (var(--cols) * 5.6)), .875rem);grid-template-columns:repeat(var(--cols), minmax(5.2em, 1fr));gap:.375em;display:grid}.desk{border:1px solid var(--desk-line);border-radius:4px;grid-template-columns:1fr 1fr;min-height:2.2em;display:grid;overflow:hidden}.desk.empty{border-style:dashed}.seat{white-space:nowrap;justify-content:center;align-items:center;padding:.3em .15em;display:flex}.seat.a{background:var(--a-bg);border-right:1px solid var(--desk-line)}.seat.b{background:var(--b-bg)}@media print{.form,.status-line,.summary{display:none!important}body{background:#fff;padding:0}.results.stale{opacity:1}.scroller{overflow:visible}}</style>
+    <script type="module" crossorigin src="/assets/seat_allocation.js"></script>
+  </head>
+  <body>
+    <h1>자리 배치</h1>
+
+    <form id="form" class="form" novalidate>
+      <div class="field">
+        <label for="W">주 수</label>
+        <input id="W" name="W" type="number" inputmode="numeric" min="1" max="30" step="1" value="8" aria-describedby="W-error" />
+        <p class="error" id="W-error"></p>
+      </div>
+      <div class="field">
+        <label for="N">남녀 각 인원</label>
+        <input id="N" name="N" type="number" inputmode="numeric" min="2" max="30" step="1" value="12" aria-describedby="N-error grid-error" />
+        <p class="error" id="N-error"></p>
+      </div>
+      <div class="field-pair">
+        <div class="fields">
+          <div class="field">
+            <label for="R">행</label>
+            <input id="R" name="R" type="number" inputmode="numeric" min="1" max="10" step="1" value="4" aria-describedby="R-error grid-error" />
+            <p class="error" id="R-error"></p>
+          </div>
+          <div class="field">
+            <label for="P">열</label>
+            <input id="P" name="P" type="number" inputmode="numeric" min="1" max="10" step="1" value="3" aria-describedby="P-error grid-error" />
+            <p class="error" id="P-error"></p>
+          </div>
+        </div>
+        <p class="error" id="grid-error"></p>
+      </div>
+      <button type="submit">적용</button>
+    </form>
+
+    <div class="status-line">
+      <progress id="progress" aria-label="계산 중" hidden></progress>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </div>
+
+    <section id="results" class="results" aria-label="주별 자리 배치"></section>
+  </body>
+</html>
