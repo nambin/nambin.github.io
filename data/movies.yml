@@ -14985,6 +14985,25 @@
     - Oscar Best Picture
   awards:
     - oscar
+- title: Paris, Texas
+  year: 1984
+  director: Wim Wenders
+  is_korean_director: false
+  imdb_id: tt0087884
+  imdb_url: https://www.imdb.com/title/tt0087884
+  tmdb_url: https://www.themoviedb.org/movie/655
+  tmdb_title: null
+  tmdb_original_title: Paris, Texas
+  tmdb_original_language: English
+  tmdb_director_name_1: Wim Wenders
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg
+  date_committed: 2026-12-13
+  award_names:
+    - Cannes Palme d'Or
+  awards:
+    - cannes
 - title: Once Upon a Time in America
   year: 1984
   director: Sergio Leone
