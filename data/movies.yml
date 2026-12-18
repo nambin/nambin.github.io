@@ -13496,6 +13496,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/3WN1H5NzLOjhY9AP848v8WPc9uu.jpg
+- title: Leaving Las Vegas
+  year: 1995
+  director: Mike Figgis
+  is_korean_director: false
+  imdb_id: tt0113627
+  imdb_url: https://www.imdb.com/title/tt0113627
+  tmdb_url: https://www.themoviedb.org/movie/451
+  tmdb_title: null
+  tmdb_original_title: Leaving Las Vegas
+  tmdb_original_language: English
+  tmdb_director_name_1: Mike Figgis
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/wTrFpGe3U65kXTldIUxuM2hmOAK.jpg
+  date_committed: 2026-12-18
 - title: Heat
   year: 1995
   director: Michael Mann
