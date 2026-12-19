@@ -12589,6 +12589,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/eTM3qtGhDU8cvjpoa6KEt5E2auU.jpg
+- title: Meet Joe Black
+  year: 1998
+  director: Martin Brest
+  is_korean_director: false
+  imdb_id: tt0119643
+  imdb_url: https://www.imdb.com/title/tt0119643
+  tmdb_url: https://www.themoviedb.org/movie/297
+  tmdb_title: null
+  tmdb_original_title: Meet Joe Black
+  tmdb_original_language: English
+  tmdb_director_name_1: Martin Brest
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/baH1LWTmKooo35s9YXkGabDJJaG.jpg
+  date_committed: 2026-12-19
 - title: The Big Lebowski
   year: 1998
   director: Joel Coen
