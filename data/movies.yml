@@ -14,6 +14,22 @@
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg
   date_committed: 2026-09-25
   masterpiece: true
+- title: You Can See Everything
+  year: 2026
+  director: Nathan Fielder
+  is_korean_director: false
+  imdb_id: tt45368240
+  imdb_url: https://www.imdb.com/title/tt45368240
+  tmdb_url: https://www.themoviedb.org/movie/1765072
+  tmdb_title: null
+  tmdb_original_title: You Can See Everything
+  tmdb_original_language: English
+  tmdb_director_name_1: Nathan Fielder
+  tmdb_director_name_2: Lance Oppenheim
+  tmdb_num_directors: 2
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg
+  date_committed: 2026-12-26
+  masterpiece: true
 - title: The Odyssey
   year: 2026
   director: Christopher Nolan
