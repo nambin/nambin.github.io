@@ -1319,6 +1319,21 @@
   tmdb_director_name_2: null
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/aslkoEQ8idTeeAHe89IxbsxWdEF.jpg
+- title: The Teachers' Lounge (Das Lehrerzimmer)
+  year: 2023
+  director: İlker Çatak
+  is_korean_director: false
+  imdb_id: tt26612950
+  imdb_url: https://www.imdb.com/title/tt26612950
+  tmdb_url: https://www.themoviedb.org/movie/998022
+  tmdb_title: The Teachers' Lounge
+  tmdb_original_title: Das Lehrerzimmer
+  tmdb_original_language: German
+  tmdb_director_name_1: İlker Çatak
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/kWXA6PfQ0PpZpoCXoeBFRciRrUw.jpg
+  date_committed: 2026-12-27
 - title: Perfect Days
   year: 2023
   director: Wim Wenders
