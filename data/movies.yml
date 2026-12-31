@@ -1334,6 +1334,21 @@
   tmdb_num_directors: 1
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/kWXA6PfQ0PpZpoCXoeBFRciRrUw.jpg
   date_committed: 2026-12-27
+- title: Coup de chance
+  year: 2023
+  director: Woody Allen
+  is_korean_director: false
+  imdb_id: tt15140278
+  imdb_url: https://www.imdb.com/title/tt15140278
+  tmdb_url: https://www.themoviedb.org/movie/859235
+  tmdb_title: null
+  tmdb_original_title: Coup de chance
+  tmdb_original_language: French
+  tmdb_director_name_1: Woody Allen
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/cvejKWAstLqgUmC4N8P81CyhJdI.jpg
+  date_committed: 2026-12-31
 - title: Perfect Days
   year: 2023
   director: Wim Wenders
