@@ -147,7 +147,9 @@
 
     #recentToggle {
       flex-shrink: 0;
-      padding: 10px 15px;
+      min-width: 80px;
+      padding: 10px 8px;
+      white-space: nowrap;
       border-radius: 8px;
       border: 1px solid #ddd;
       background: #fff;
@@ -160,9 +162,27 @@
       color: #3498db;
     }
 
-    #recentToggle.active {
+    #recentToggle.recent {
       background: #3498db;
       border-color: #3498db;
+      color: #fff;
+    }
+
+    #recentToggle.recent:hover {
+      background: #2980b9;
+      border-color: #2980b9;
+      color: #fff;
+    }
+
+    #recentToggle.recent-desc {
+      background: #16a085;
+      border-color: #16a085;
+      color: #fff;
+    }
+
+    #recentToggle.recent-desc:hover {
+      background: #138d75;
+      border-color: #138d75;
       color: #fff;
     }
   </style>
@@ -176,7 +196,7 @@
     <a href="/movies.html" id="clear-filter" title="Clear filter">&times;</a>
   </div>
   <div class="search-container">
-    <button type="button" id="recentToggle" aria-pressed="false" title="Show only movies added in the last year">Recent</button>
+    <button type="button" id="recentToggle">All</button>
     <input type="search" id="searchInput" placeholder="Search by title, director, year, lanuguage, awards ..."
       aria-label="Search movies">
   </div>

@@ -1,7 +1,10 @@
 // includes/movies.js
 
 function initMovieFilter() {
+  const movieList = document.querySelector('.movie-list');
   const movieCards = document.querySelectorAll('.movie-card');
+  const originalOrder = Array.from(movieCards);
+  let isSortedDesc = false;
   const recentToggle = document.getElementById('recentToggle');
   const clearFilterLink = document.getElementById('clear-filter');
 
@@ -9,16 +12,21 @@ function initMovieFilter() {
   recentCutoff.setHours(0, 0, 0, 0);
   recentCutoff.setDate(recentCutoff.getDate() - 180);
 
-  // Keep their href's `recent`, `start_date`, and `end_date` params in sync
-  // with current filter states so they stay applied on top of whichever of
-  // those filters gets clicked next, instead of being overridden by it.
-  function _syncFilterLinks(recentActive, startDate, endDate) {
+  // Keep their href's `recent`, `desc_date_committed`, `start_date`, and `end_date`
+  // params in sync with current filter states so they stay applied on top of
+  // whichever of those filters gets clicked next, instead of being overridden by it.
+  function _syncFilterLinks(recentActive, descDateCommitted, startDate, endDate) {
     document.querySelectorAll('.director-filter-link, .badge-link').forEach(link => {
       const url = new URL(link.getAttribute('href'), window.location.href);
       if (recentActive) {
         url.searchParams.set('recent', 'true');
       } else {
         url.searchParams.delete('recent');
+      }
+      if (descDateCommitted) {
+        url.searchParams.set('desc_date_committed', 'true');
+      } else {
+        url.searchParams.delete('desc_date_committed');
       }
       if (startDate) {
         url.searchParams.set('start_date', startDate);
@@ -35,13 +43,17 @@ function initMovieFilter() {
   }
 
   // The "×" clear-filter link drops the named filter (director/masterpiece/
-  // my_best/award) — but if Recent or date filters are active they should stay active,
-  // not get wiped along with the rest, so this rebuilds the link's href to carry them forward.
-  function _updateClearFilterHref(recentActive, startDate, endDate) {
+  // my_best/award) — but if Recent, sort, or date filters are active they should
+  // stay active, not get wiped along with the rest, so this rebuilds the link's
+  // href to carry them forward.
+  function _updateClearFilterHref(recentActive, descDateCommitted, startDate, endDate) {
     if (!clearFilterLink) return;
     const url = new URL(window.location.pathname, window.location.href);
     if (recentActive) {
       url.searchParams.set('recent', 'true');
+    }
+    if (descDateCommitted) {
+      url.searchParams.set('desc_date_committed', 'true');
     }
     if (startDate) {
       url.searchParams.set('start_date', startDate);
@@ -50,6 +62,28 @@ function initMovieFilter() {
       url.searchParams.set('end_date', endDate);
     }
     clearFilterLink.setAttribute('href', url.pathname + url.search);
+  }
+
+  function _sortMovies(descDateCommitted) {
+    const shouldSortDesc = !!descDateCommitted;
+    if (!movieList || shouldSortDesc === isSortedDesc) return;
+    isSortedDesc = shouldSortDesc;
+
+    const ordered = shouldSortDesc
+      ? [...originalOrder].sort((a, b) => {
+          const dateA = a.getAttribute('data-date-committed');
+          const dateB = b.getAttribute('data-date-committed');
+          if (!dateA && !dateB) return 0;
+          if (!dateA) return 1;
+          if (!dateB) return -1;
+          if (dateA === dateB) return 0;
+          return dateA < dateB ? 1 : -1;
+        })
+      : originalOrder;
+
+    const fragment = document.createDocumentFragment();
+    ordered.forEach(card => fragment.appendChild(card));
+    movieList.appendChild(fragment);
   }
 
   function _filterMovies(searchTerm, director, masterpiece, myBest, award, recentOnly, startDate, endDate) {
@@ -104,15 +138,20 @@ function initMovieFilter() {
     const myBestParam = params.get('my_best');
     const awardParam = params.get('award');
     const recentParam = params.get('recent');
+    const descDateCommittedParam = params.get('desc_date_committed');
     const startDateParam = params.get('start_date');
     const endDateParam = params.get('end_date');
 
     if (recentToggle) {
-      recentToggle.classList.toggle('active', !!recentParam);
-      recentToggle.setAttribute('aria-pressed', recentParam ? 'true' : 'false');
+      const isRecentDesc = !!(recentParam && descDateCommittedParam);
+      const isRecentOnly = !!(recentParam && !descDateCommittedParam);
+      recentToggle.classList.toggle('recent', isRecentOnly);
+      recentToggle.classList.toggle('recent-desc', isRecentDesc);
+      recentToggle.textContent = isRecentDesc ? '6 Month ↓' : (isRecentOnly ? '6 Month' : 'All');
     }
-    _syncFilterLinks(!!recentParam, startDateParam, endDateParam);
-    _updateClearFilterHref(!!recentParam, startDateParam, endDateParam);
+    _sortMovies(descDateCommittedParam);
+    _syncFilterLinks(!!recentParam, !!descDateCommittedParam, startDateParam, endDateParam);
+    _updateClearFilterHref(!!recentParam, !!descDateCommittedParam, startDateParam, endDateParam);
 
     if (searchInput.value || directorParam || masterpieceParam || myBestParam || awardParam || recentParam || startDateParam || endDateParam) {
       decodedDirectorParam = directorParam ? decodeURIComponent(directorParam) : null;
@@ -202,10 +241,14 @@ function initMovieFilter() {
   if (recentToggle) {
     recentToggle.addEventListener('click', () => {
       const params = new URLSearchParams(window.location.search);
-      if (params.get('recent')) {
+      if (params.get('recent') && params.get('desc_date_committed')) {
         params.delete('recent');
+        params.delete('desc_date_committed');
+      } else if (params.get('recent')) {
+        params.set('desc_date_committed', 'true');
       } else {
         params.set('recent', 'true');
+        params.delete('desc_date_committed');
       }
       const newSearch = params.toString();
       const newUrl = window.location.pathname + (newSearch ? `?${newSearch}` : '');
