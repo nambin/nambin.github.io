@@ -222,6 +222,21 @@
   tmdb_num_directors: 2
   tmdb_poster_url: https://image.tmdb.org/t/p/w200/yihdXomYb5kTeSivtFndMy5iDmf.jpg
   date_committed: 2026-05-10
+- title: Fatherland
+  year: 2026
+  director: Paweł Pawlikowski
+  is_korean_director: false
+  imdb_id: tt37304295
+  imdb_url: https://www.imdb.com/title/tt37304295
+  tmdb_url: https://www.themoviedb.org/movie/1437696
+  tmdb_title: null
+  tmdb_original_title: Fatherland
+  tmdb_original_language: English
+  tmdb_director_name_1: Paweł Pawlikowski
+  tmdb_director_name_2: null
+  tmdb_num_directors: 1
+  tmdb_poster_url: https://image.tmdb.org/t/p/w200/oNejN1l69nBF8LdQwy5FkAQZT44.jpg
+  date_committed: 2027-01-01
 - title: Chevittorma (ചെവിട്ടോർമ്മ)
   year: 2026
   director: Leo Thaddeus
